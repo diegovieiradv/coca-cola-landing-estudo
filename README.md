@@ -2,6 +2,8 @@
 
 Exercício não oficial de HTML e CSS para praticar composição visual de uma página de produto. A página reúne texto, imagens e ícones sobre um fundo recortado com `clip-path`.
 
+[Ver demonstração](https://project-coca-cola-three.vercel.app/)
+
 ## O que o código demonstra
 
 - [HTML](index.html): navegação, apresentação de produto e atalho de teclado para o conteúdo principal.
