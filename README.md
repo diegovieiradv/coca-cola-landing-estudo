@@ -1,5 +1,7 @@
 # Landing page inspirada na Coca-Cola
 
+![Tela da landing page demonstrativa, estudo não oficial](coca-cola-interface.png)
+
 Exercício não oficial de HTML e CSS para praticar composição visual de uma página de produto. A página reúne texto, imagens e ícones sobre um fundo recortado com `clip-path`.
 
 [Ver demonstração](https://project-coca-cola-three.vercel.app/)
